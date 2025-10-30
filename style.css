@@ -1,0 +1,69 @@
+/* General Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header, footer {
+  text-align: center;
+  background-color: #4a90e2;
+  color: white;
+  padding: 1em;
+}
+
+.course-section {
+  max-width: 800px;
+  margin: 2em auto;
+  padding: 1em;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.courses-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5em;
+  margin-top: 1.5em;
+}
+
+.course-card {
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1em;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.course-card:hover {
+  transform: scale(1.03);
+  border-color: #4a90e2;
+}
+
+.back-btn, .complete-btn {
+  background: #4a90e2;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 1em;
+}
+
+.back-btn:hover, .complete-btn:hover {
+  background: #357abd;
+}
+
+.hidden {
+  display: none;
+}
+
+.success-msg {
+  color: green;
+  font-weight: bold;
+  margin-top: 1em;
+}
